@@ -1,4 +1,4 @@
-# I am Acceleron66 btw
+# I am Acceleron66
 
 you can find me on https://www.youtube.com/@Acceleron66 or http://acceleron66.42web.io/
 
